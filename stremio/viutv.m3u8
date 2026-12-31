@@ -1,0 +1,6 @@
+#EXTM3U
+#EXT-X-VERSION:7
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Main",DEFAULT=YES,AUTOSELECT=YES,URI="https://cdn10.fast.hidns.vip/163189/viu/audio/index.php"
+#EXT-X-STREAM-INF:BANDWIDTH=4600000,CODECS="avc1.4d402a,mp4a.40.2",RESOLUTION=1920x1080,AUDIO="audio"
+https://cdn10.fast.hidns.vip/163189/viu/video/index.php
