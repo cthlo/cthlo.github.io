@@ -1,0 +1,8 @@
+{
+  "streams": [
+    {
+      "url": "http://27.41.251.17:1080/hls/568/index.m3u8",
+      "title": "Stream"
+    }
+  ]
+}

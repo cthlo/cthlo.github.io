@@ -1,0 +1,60 @@
+{
+  "metas": [
+    {
+      "id": "hktv-classicmovies",
+      "type": "tv",
+      "name": "Classic Movies",
+      "poster": "https://i.imgur.com/PwgiHUQ.png",
+      "posterShape": "square",
+      "description": "Country: HK\nCategories: movies"
+    },
+    {
+      "id": "hktv-jade",
+      "type": "tv",
+      "name": "Jade",
+      "poster": "https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png",
+      "posterShape": "square",
+      "description": "Country: HK\nCategories: entertainment"
+    },
+    {
+      "id": "hktv-newsworld",
+      "type": "tv",
+      "name": "NewsWorld",
+      "poster": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/e58c409f-711e-4690-98de-e92a88440011-width200-quality90.jpeg",
+      "posterShape": "square",
+      "description": "Country: HK\nCategories: news"
+    },
+    {
+      "id": "hktv-pearl",
+      "type": "tv",
+      "name": "Pearl",
+      "poster": "https://i.imgur.com/UPdcMkW.png",
+      "posterShape": "square",
+      "description": "Country: HK\nCategories: general"
+    },
+    {
+      "id": "hktv-petclubtv",
+      "type": "tv",
+      "name": "Pet Club TV",
+      "poster": "https://i.imgur.com/ykPNNwQ.png",
+      "posterShape": "square",
+      "description": "Country: HK\nCategories: entertainment"
+    },
+    {
+      "id": "hktv-rthktv31",
+      "type": "tv",
+      "name": "RTHK TV 31",
+      "poster": "https://i.imgur.com/kf818kM.png",
+      "posterShape": "square",
+      "description": "Country: HK"
+    },
+    {
+      "id": "hktv-viutv",
+      "type": "tv",
+      "name": "ViuTV",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png",
+      "posterShape": "square",
+      "description": "Country: HK"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "id": "hktv-classicmovies",
+    "type": "tv",
+    "name": "Classic Movies",
+    "poster": "https://i.imgur.com/PwgiHUQ.png",
+    "posterShape": "square",
+    "description": "Country: HK\nCategories: movies"
+  }
+}

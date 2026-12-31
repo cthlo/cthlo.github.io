@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "id": "hktv-jade",
+    "type": "tv",
+    "name": "Jade",
+    "poster": "https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png",
+    "posterShape": "square",
+    "description": "Country: HK\nCategories: entertainment"
+  }
+}

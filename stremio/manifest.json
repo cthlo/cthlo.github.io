@@ -1,0 +1,24 @@
+{
+  "types": [
+    "tv"
+  ],
+  "idPrefixes": [
+    "hktv-"
+  ],
+  "description": "HK TV",
+  "version": "1.0.0",
+  "name": "Hong Kong TV",
+  "id": "local.hk.tv.snapshot",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "catalogs": [
+    {
+      "name": "Hong Kong TV",
+      "id": "hk",
+      "type": "tv"
+    }
+  ]
+}

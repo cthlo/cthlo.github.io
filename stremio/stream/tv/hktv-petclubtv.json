@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "url": "https://petclub-samsungaus.amagi.tv/playlist.m3u8",
+      "title": "Stream"
+    },
+    {
+      "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8",
+      "title": "Stream"
+    }
+  ]
+}
