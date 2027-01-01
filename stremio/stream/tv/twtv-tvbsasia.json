@@ -1,0 +1,11 @@
+{
+  "streams": [
+    {
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "title": "Live TV",
+      "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8"
+    }
+  ]
+}

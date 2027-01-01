@@ -1,0 +1,11 @@
+{
+  "streams": [
+    {
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "title": "Live TV",
+      "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8"
+    }
+  ]
+}

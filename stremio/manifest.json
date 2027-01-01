@@ -3,12 +3,13 @@
     "tv"
   ],
   "idPrefixes": [
-    "hktv-"
+    "hktv-",
+    "twtv-"
   ],
-  "description": "HK TV",
-  "version": "1.0.0",
-  "name": "Hong Kong TV",
-  "id": "local.hk.tv.snapshot",
+  "description": "Live TV channels from Hong Kong and Taiwan.",
+  "version": "1.1.0",
+  "name": "TV Channels",
+  "id": "io.github.cthlo.tvchannels",
   "resources": [
     "catalog",
     "meta",
@@ -18,6 +19,11 @@
     {
       "name": "Hong Kong TV",
       "id": "hk",
+      "type": "tv"
+    },
+    {
+      "name": "Taiwan TV",
+      "id": "tw",
       "type": "tv"
     }
   ]

@@ -1,0 +1,11 @@
+{
+  "streams": [
+    {
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "title": "Live TV",
+      "url": "https://live.streamingfast.net/osmflivech2.m3u8"
+    }
+  ]
+}

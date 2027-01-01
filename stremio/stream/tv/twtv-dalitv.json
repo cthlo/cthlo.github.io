@@ -1,0 +1,11 @@
+{
+  "streams": [
+    {
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "title": "Live TV",
+      "url": "http://www.dalitv.com.tw:4568/live/dali/index.m3u8"
+    }
+  ]
+}

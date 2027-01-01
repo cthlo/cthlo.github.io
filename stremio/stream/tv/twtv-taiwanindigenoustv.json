@@ -1,0 +1,11 @@
+{
+  "streams": [
+    {
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "title": "Live TV",
+      "url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "id": "twtv-ctvnewschannel",
+    "type": "tv",
+    "name": "CTV News",
+    "poster": "https://i.imgur.com/0CYU3N0.png",
+    "posterShape": "square",
+    "description": "Network: China Television\nCountry: TW\nCategories: news"
+  }
+}

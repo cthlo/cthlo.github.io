@@ -1,0 +1,140 @@
+{
+  "metas": [
+    {
+      "id": "twtv-beautifullifetv",
+      "type": "tv",
+      "name": "Beautiful Life TV",
+      "poster": "https://i.imgur.com/hkwcBM9.png",
+      "posterShape": "square",
+      "description": "Country: TW\nCategories: religious"
+    },
+    {
+      "id": "twtv-cgntvchinese",
+      "type": "tv",
+      "name": "CGNTV Chinese",
+      "poster": "https://i.imgur.com/bPoPAbR.png",
+      "posterShape": "square",
+      "description": "Network: CGN\nCountry: TW\nCategories: religious"
+    },
+    {
+      "id": "twtv-congresschannel1",
+      "type": "tv",
+      "name": "Congress Channel 1",
+      "poster": "https://i.imgur.com/0dVlvsz.png",
+      "posterShape": "square",
+      "description": "Country: TW\nCategories: legislative"
+    },
+    {
+      "id": "twtv-congresschannel2",
+      "type": "tv",
+      "name": "Congress Channel 2",
+      "poster": "https://i.imgur.com/htGr996.png",
+      "posterShape": "square",
+      "description": "Country: TW\nCategories: legislative"
+    },
+    {
+      "id": "twtv-ctvnewschannel",
+      "type": "tv",
+      "name": "CTV News",
+      "poster": "https://i.imgur.com/0CYU3N0.png",
+      "posterShape": "square",
+      "description": "Network: China Television\nCountry: TW\nCategories: news"
+    },
+    {
+      "id": "twtv-dalitv",
+      "type": "tv",
+      "name": "Dali TV",
+      "poster": "https://i.imgur.com/pFIMLsA.png",
+      "posterShape": "square",
+      "description": "Country: TW\nCategories: general"
+    },
+    {
+      "id": "twtv-ftvnews",
+      "type": "tv",
+      "name": "FTV News",
+      "poster": "https://i.imgur.com/j9Gebr5.png",
+      "posterShape": "square",
+      "description": "Country: TW\nCategories: news"
+    },
+    {
+      "id": "twtv-good2",
+      "type": "tv",
+      "name": "Good 2",
+      "poster": "https://i.imgur.com/YxFRoft.png",
+      "posterShape": "square",
+      "description": "Country: TW\nCategories: religious"
+    },
+    {
+      "id": "twtv-goodtv",
+      "type": "tv",
+      "name": "Good TV",
+      "poster": "https://i.imgur.com/k28Kc3o.png",
+      "posterShape": "square",
+      "description": "Country: TW\nCategories: religious"
+    },
+    {
+      "id": "twtv-pts",
+      "type": "tv",
+      "name": "PTS",
+      "poster": "https://i.imgur.com/R9hwOZx.png",
+      "posterShape": "square",
+      "description": "Country: TW"
+    },
+    {
+      "id": "twtv-ptstaigi",
+      "type": "tv",
+      "name": "PTS Taigi",
+      "poster": "https://i.imgur.com/d8IBKLF.png",
+      "posterShape": "square",
+      "description": "Country: TW"
+    },
+    {
+      "id": "twtv-suprememastertv",
+      "type": "tv",
+      "name": "Supreme Master TV",
+      "poster": "https://i.imgur.com/kFMHayP.png",
+      "posterShape": "square",
+      "description": "Country: TW"
+    },
+    {
+      "id": "twtv-taiwanindigenoustv",
+      "type": "tv",
+      "name": "Taiwan Indigenous TV",
+      "poster": "https://i.imgur.com/QqIdVqz.png",
+      "posterShape": "square",
+      "description": "Country: TW\nCategories: general"
+    },
+    {
+      "id": "twtv-ttvnews",
+      "type": "tv",
+      "name": "TTV News",
+      "poster": "https://i.imgur.com/AfkK0gv.png",
+      "posterShape": "square",
+      "description": "Country: TW\nCategories: news"
+    },
+    {
+      "id": "twtv-tvbsasia",
+      "type": "tv",
+      "name": "TVBS-Asia",
+      "poster": "https://i.imgur.com/4S1rkhm.png",
+      "posterShape": "square",
+      "description": "Network: TVBS\nCountry: TW\nCategories: entertainment"
+    },
+    {
+      "id": "twtv-wxtv",
+      "type": "tv",
+      "name": "WXTV",
+      "poster": "https://i.imgur.com/s8tiTeb.png",
+      "posterShape": "square",
+      "description": "Country: TW\nCategories: religious"
+    },
+    {
+      "id": "twtv-taiwanplus",
+      "type": "tv",
+      "name": "TaiwanPlus",
+      "poster": "https://i.imgur.com/SfcZyqm.png",
+      "posterShape": "square",
+      "description": "Country: TW"
+    }
+  ]
+}

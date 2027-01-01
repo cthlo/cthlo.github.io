@@ -1,0 +1,11 @@
+{
+  "streams": [
+    {
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "title": "Live TV",
+      "url": "https://lbs-us1.suprememastertv.com/720p.m3u8"
+    }
+  ]
+}

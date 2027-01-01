@@ -1,0 +1,11 @@
+{
+  "streams": [
+    {
+      "behaviorHints": {
+        "notWebReady": true
+      },
+      "title": "Live TV",
+      "url": "https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8"
+    }
+  ]
+}
