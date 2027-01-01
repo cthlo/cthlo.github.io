@@ -1,8 +1,18 @@
 {
   "streams": [
     {
+      "url": "https://cdn.qd.je/163189/mzt",
+      "title": "1080p · Live",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    },
+    {
       "url": "http://27.41.251.17:1080/hls/568/index.m3u8",
-      "title": "Stream"
+      "title": "576p · Backup",
+      "behaviorHints": {
+        "notWebReady": true
+      }
     }
   ]
 }

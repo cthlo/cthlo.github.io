@@ -2,11 +2,17 @@
   "streams": [
     {
       "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
-      "title": "Stream"
+      "title": "Adaptive · Up to 1080p",
+      "behaviorHints": {
+        "notWebReady": true
+      }
     },
     {
       "url": "https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8",
-      "title": "Stream"
+      "title": "Alternate feed",
+      "behaviorHints": {
+        "notWebReady": true
+      }
     }
   ]
 }

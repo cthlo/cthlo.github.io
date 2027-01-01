@@ -3,12 +3,23 @@
     {
       "url": "https://cdn5.163189.xyz/163189/viu",
       "title": "ViuTV - Direct HTTPS",
-      "behaviorHints": { "notWebReady": true }
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    },
+    {
+      "url": "https://cdn.qd.je/163189/viu",
+      "title": "1080p · Alternate link",
+      "behaviorHints": {
+        "notWebReady": true
+      }
     },
     {
       "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
       "title": "ViuTV - Original redirect",
-      "behaviorHints": { "notWebReady": true }
+      "behaviorHints": {
+        "notWebReady": true
+      }
     }
   ]
 }

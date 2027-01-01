@@ -3,7 +3,7 @@
     {
       "id": "twtv-beautifullifetv",
       "type": "tv",
-      "name": "Beautiful Life TV",
+      "name": "人間衛視",
       "poster": "https://i.imgur.com/hkwcBM9.png",
       "posterShape": "square",
       "description": "Country: TW\nCategories: religious"
@@ -11,7 +11,7 @@
     {
       "id": "twtv-cgntvchinese",
       "type": "tv",
-      "name": "CGNTV Chinese",
+      "name": "CGN中文台",
       "poster": "https://i.imgur.com/bPoPAbR.png",
       "posterShape": "square",
       "description": "Network: CGN\nCountry: TW\nCategories: religious"
@@ -19,7 +19,7 @@
     {
       "id": "twtv-congresschannel1",
       "type": "tv",
-      "name": "Congress Channel 1",
+      "name": "國會頻道1",
       "poster": "https://i.imgur.com/0dVlvsz.png",
       "posterShape": "square",
       "description": "Country: TW\nCategories: legislative"
@@ -27,31 +27,87 @@
     {
       "id": "twtv-congresschannel2",
       "type": "tv",
-      "name": "Congress Channel 2",
+      "name": "國會頻道2",
       "poster": "https://i.imgur.com/htGr996.png",
       "posterShape": "square",
       "description": "Country: TW\nCategories: legislative"
     },
     {
+      "id": "twtv-ctinews",
+      "type": "tv",
+      "name": "中天新聞",
+      "poster": "https://i.imgur.com/FZONZEr.png",
+      "posterShape": "square",
+      "description": "Taiwan · Live news"
+    },
+    {
+      "id": "twtv-ctsnews",
+      "type": "tv",
+      "name": "華視新聞資訊台",
+      "poster": "https://i.imgur.com/V1EVtRm.png",
+      "posterShape": "square",
+      "description": "Taiwan · Live news"
+    },
+    {
       "id": "twtv-ctvnewschannel",
       "type": "tv",
-      "name": "CTV News",
+      "name": "中視新聞台",
       "poster": "https://i.imgur.com/0CYU3N0.png",
       "posterShape": "square",
       "description": "Network: China Television\nCountry: TW\nCategories: news"
     },
     {
+      "id": "twtv-daai1",
+      "type": "tv",
+      "name": "大愛一臺",
+      "poster": "https://i.imgur.com/KdJi9af.png",
+      "posterShape": "square",
+      "description": "Taiwan · Documentaries, drama and culture"
+    },
+    {
       "id": "twtv-dalitv",
       "type": "tv",
-      "name": "Dali TV",
+      "name": "大立電視台",
       "poster": "https://i.imgur.com/pFIMLsA.png",
       "posterShape": "square",
       "description": "Country: TW\nCategories: general"
     },
     {
+      "id": "twtv-ebcnews",
+      "type": "tv",
+      "name": "東森新聞台",
+      "poster": "https://i.imgur.com/QFZs80p.png",
+      "posterShape": "square",
+      "description": "Taiwan · Live news"
+    },
+    {
+      "id": "twtv-ebcsuper",
+      "type": "tv",
+      "name": "東森超視",
+      "poster": "https://i.imgur.com/V0Ex0c0.png",
+      "posterShape": "square",
+      "description": "Taiwan · Entertainment and talk shows"
+    },
+    {
+      "id": "twtv-ebcvariety",
+      "type": "tv",
+      "name": "東森綜合台",
+      "poster": "https://i.imgur.com/H0lfVpg.png",
+      "posterShape": "square",
+      "description": "Taiwan · Variety and entertainment"
+    },
+    {
+      "id": "twtv-ettvamerica",
+      "type": "tv",
+      "name": "東森美洲台",
+      "poster": "https://i.imgur.com/LmkLeO0.png",
+      "posterShape": "square",
+      "description": "Taiwanese programming · North American edition"
+    },
+    {
       "id": "twtv-ftvnews",
       "type": "tv",
-      "name": "FTV News",
+      "name": "民視新聞台",
       "poster": "https://i.imgur.com/j9Gebr5.png",
       "posterShape": "square",
       "description": "Country: TW\nCategories: news"
@@ -59,7 +115,7 @@
     {
       "id": "twtv-good2",
       "type": "tv",
-      "name": "Good 2",
+      "name": "GOOD TV真理造就台",
       "poster": "https://i.imgur.com/YxFRoft.png",
       "posterShape": "square",
       "description": "Country: TW\nCategories: religious"
@@ -67,7 +123,7 @@
     {
       "id": "twtv-goodtv",
       "type": "tv",
-      "name": "Good TV",
+      "name": "GOOD TV好消息電視台",
       "poster": "https://i.imgur.com/k28Kc3o.png",
       "posterShape": "square",
       "description": "Country: TW\nCategories: religious"
@@ -75,23 +131,47 @@
     {
       "id": "twtv-pts",
       "type": "tv",
-      "name": "PTS",
+      "name": "公視主頻",
       "poster": "https://i.imgur.com/R9hwOZx.png",
       "posterShape": "square",
       "description": "Country: TW"
     },
     {
+      "id": "twtv-ptsnews",
+      "type": "tv",
+      "name": "公視新聞",
+      "poster": "https://i.imgur.com/R9hwOZx.png",
+      "posterShape": "square",
+      "description": "Taiwan · Live news"
+    },
+    {
       "id": "twtv-ptstaigi",
       "type": "tv",
-      "name": "PTS Taigi",
+      "name": "公視台語台",
       "poster": "https://i.imgur.com/d8IBKLF.png",
       "posterShape": "square",
       "description": "Country: TW"
     },
     {
+      "id": "twtv-setnews",
+      "type": "tv",
+      "name": "三立新聞台",
+      "poster": "https://i.imgur.com/EGVbAvJ.png",
+      "posterShape": "square",
+      "description": "Taiwan · Live news"
+    },
+    {
+      "id": "twtv-setoverseas",
+      "type": "tv",
+      "name": "三立新聞（海外版）",
+      "poster": "https://i.imgur.com/EGVbAvJ.png",
+      "posterShape": "square",
+      "description": "Taiwan · Live news"
+    },
+    {
       "id": "twtv-suprememastertv",
       "type": "tv",
-      "name": "Supreme Master TV",
+      "name": "無上師電視台",
       "poster": "https://i.imgur.com/kFMHayP.png",
       "posterShape": "square",
       "description": "Country: TW"
@@ -99,23 +179,47 @@
     {
       "id": "twtv-taiwanindigenoustv",
       "type": "tv",
-      "name": "Taiwan Indigenous TV",
+      "name": "原住民族電視台",
       "poster": "https://i.imgur.com/QqIdVqz.png",
       "posterShape": "square",
       "description": "Country: TW\nCategories: general"
     },
     {
+      "id": "twtv-taiwanplus",
+      "type": "tv",
+      "name": "TaiwanPlus（台灣國際英語頻道）",
+      "poster": "https://i.imgur.com/SfcZyqm.png",
+      "posterShape": "square",
+      "description": "Country: TW"
+    },
+    {
       "id": "twtv-ttvnews",
       "type": "tv",
-      "name": "TTV News",
+      "name": "台視新聞台",
       "poster": "https://i.imgur.com/AfkK0gv.png",
       "posterShape": "square",
       "description": "Country: TW\nCategories: news"
     },
     {
+      "id": "twtv-tvbsnews",
+      "type": "tv",
+      "name": "TVBS新聞台",
+      "poster": "https://i.imgur.com/171lwfg.png",
+      "posterShape": "square",
+      "description": "Taiwan · Live news"
+    },
+    {
+      "id": "twtv-tvbsweb",
+      "type": "tv",
+      "name": "TVBS網路獨家新聞",
+      "poster": "https://i.imgur.com/171lwfg.png",
+      "posterShape": "square",
+      "description": "Taiwan · Live news"
+    },
+    {
       "id": "twtv-tvbsasia",
       "type": "tv",
-      "name": "TVBS-Asia",
+      "name": "TVBS亞洲台",
       "poster": "https://i.imgur.com/4S1rkhm.png",
       "posterShape": "square",
       "description": "Network: TVBS\nCountry: TW\nCategories: entertainment"
@@ -123,18 +227,26 @@
     {
       "id": "twtv-wxtv",
       "type": "tv",
-      "name": "WXTV",
+      "name": "唯心電視台",
       "poster": "https://i.imgur.com/s8tiTeb.png",
       "posterShape": "square",
       "description": "Country: TW\nCategories: religious"
     },
     {
-      "id": "twtv-taiwanplus",
+      "id": "twtv-bromance",
       "type": "tv",
-      "name": "TaiwanPlus",
-      "poster": "https://i.imgur.com/SfcZyqm.png",
+      "name": "愛上哥們（連續播映）",
+      "poster": "https://upload.wikimedia.org/wikipedia/zh/9/9e/SETTV_Metro_Chinnel.png",
       "posterShape": "square",
-      "description": "Country: TW"
+      "description": "Taiwan · Nonstop episodes of Bromance. The featured drama can change."
+    },
+    {
+      "id": "twtv-ftvvariety",
+      "type": "tv",
+      "name": "綜藝大集合（連續播映）",
+      "poster": "https://i.imgur.com/q8ahtbT.png",
+      "posterShape": "square",
+      "description": "Taiwan · Nonstop episodes of the FTV variety show"
     }
   ]
 }

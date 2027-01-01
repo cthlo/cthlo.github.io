@@ -1,0 +1,11 @@
+{
+  "streams": [
+    {
+      "url": "http://50.7.38.210:8072/ettvzhonghe/playlist.m3u8",
+      "title": "1080p · Live",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

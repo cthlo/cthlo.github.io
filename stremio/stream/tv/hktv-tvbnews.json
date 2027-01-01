@@ -1,0 +1,11 @@
+{
+  "streams": [
+    {
+      "url": "https://cdn.qd.je/163189/wxxw",
+      "title": "1080p · Live",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}

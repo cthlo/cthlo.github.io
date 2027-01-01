@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "id": "hktv-tvbnews",
+    "type": "tv",
+    "name": "無綫新聞台",
+    "poster": "https://i.imgur.com/Gwij0Fj.png",
+    "posterShape": "square",
+    "description": "Hong Kong · News"
+  }
+}

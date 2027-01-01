@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "id": "twtv-ctinews",
+    "type": "tv",
+    "name": "中天新聞",
+    "poster": "https://i.imgur.com/FZONZEr.png",
+    "posterShape": "square",
+    "description": "Taiwan · Live news"
+  }
+}

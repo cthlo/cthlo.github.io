@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "id": "twtv-setnews",
+    "type": "tv",
+    "name": "三立新聞台",
+    "poster": "https://i.imgur.com/EGVbAvJ.png",
+    "posterShape": "square",
+    "description": "Taiwan · Live news"
+  }
+}

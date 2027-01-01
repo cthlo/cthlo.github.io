@@ -7,7 +7,7 @@
     "twtv-"
   ],
   "description": "Live TV channels from Hong Kong and Taiwan.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "name": "TV Channels",
   "id": "io.github.cthlo.tvchannels",
   "resources": [
